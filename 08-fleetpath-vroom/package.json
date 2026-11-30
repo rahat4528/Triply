@@ -1,0 +1,7 @@
+{
+  "name": "08-fleetpath-vroom",
+  "version": "1.0.0",
+  "description": "Vehicle Routing & Multi-Stop Delivery Optimizer (Blueprint #98)",
+  "scripts": { "test": "node --test tests/fleetpath.test.js" },
+  "license": "MIT"
+}

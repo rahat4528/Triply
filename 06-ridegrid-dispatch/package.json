@@ -1,0 +1,7 @@
+{
+  "name": "06-ridegrid-dispatch",
+  "version": "1.0.0",
+  "description": "On-Demand Passenger Pickup & Driver Matching App (Blueprint #86)",
+  "scripts": { "test": "node --test tests/ridegrid.test.js" },
+  "license": "MIT"
+}

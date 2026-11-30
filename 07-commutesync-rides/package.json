@@ -1,0 +1,7 @@
+{
+  "name": "07-commutesync-rides",
+  "version": "1.0.0",
+  "description": "Real-Time Urban Ride-Hailing Platform (Blueprint #87)",
+  "scripts": { "test": "node --test tests/commutesync.test.js" },
+  "license": "MIT"
+}
